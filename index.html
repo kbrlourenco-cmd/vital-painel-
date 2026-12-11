@@ -75,7 +75,7 @@
  .chat-linha button{background:#132A44;color:#fff;border:none;border-radius:9px;padding:0 16px;font-weight:600;cursor:pointer;}
  .chat-linha button:disabled{background:#AEB8C2;cursor:default;}
 </style></head><body><div class="wrap">
-<header><h1>Bom dia, Kleber! &#128075;</h1><p>Quinta, 10 de dezembro</p></header>
+<header><h1>Bom dia, Kleber! &#128075;</h1><p>Sexta, 11 de dezembro</p></header>
 
 <div class="tabs">
   <button class="tab on" data-t="hoje">Hoje</button>
@@ -90,15 +90,15 @@
     <div class="corpo">
       <div class="gauge"><svg width="104" height="104" viewBox="0 0 96 96">
 <circle cx="48" cy="48" r="42" fill="none" stroke="#EDECE7" stroke-width="9"/>
-<circle cx="48" cy="48" r="42" fill="none" stroke="#B0710F" stroke-width="9"
- stroke-dasharray="263.9" stroke-dashoffset="142.5"
+<circle cx="48" cy="48" r="42" fill="none" stroke="#6E6E68" stroke-width="9"
+ stroke-dasharray="263.9" stroke-dashoffset="263.9"
  stroke-linecap="round" transform="rotate(-90 48 48)"/>
-<text x="48" y="52" text-anchor="middle" font-size="24" font-weight="700" fill="#B0710F">46</text>
+<text x="48" y="52" text-anchor="middle" font-size="24" font-weight="700" fill="#6E6E68">—</text>
 <text x="48" y="68" text-anchor="middle" font-size="10" fill="#6E6E68">/100</text>
 </svg></div>
       <div>
-        <div class="label" style="color:#B0710F;">Dia leve</div>
-        <div class="desc">Da pra treinar, mas leve. Nao force o ritmo hoje. Motivo: sono fraco na ultima noite (nota 57). (-19% vs sua media dos ultimos 7 dias.)</div>
+        <div class="label" style="color:#6E6E68;">Sem dados</div>
+        <div class="desc">Sem leitura do Garmin hoje.</div>
       </div>
     </div>
     <a href="#sinais" class="link">Ver detalhes &rarr;</a>
@@ -116,21 +116,21 @@
   
 
   <div class="sect" id="sinais">Principais sinais</div>
-  <div class="grid"><div class="c"><p class="k">Sono</p><p class="v">57</p><p class="s" style="color:#C0392B;font-weight:600;">5h25 dormidas · -19% vs sua media</p></div><div class="c"><p class="k">Equilibrio do coracao</p><p class="v">Equilibrado</p><p class="s" style="color:#4E7D1B;font-weight:600;">36ms · -3% vs media</p></div><div class="c"><p class="k">Coracao em repouso</p><p class="v">60 bpm</p><p class="s" style="color:#B0710F;font-weight:600;">+2 bpm vs media</p></div><div class="c"><p class="k">Bateria do corpo</p><p class="v">55%</p><p class="s" style="color:#C0392B;font-weight:600;">Media · -24% vs sua media</p></div></div>
-  <div class="sect">Fases do sono</div><div class="box"><div class="fase-sono"><div class="fase-topo"><span>Profundo</span><span>0h59</span></div><div class="fase-barra"><div class="fase-fill" style="width:18%;"></div></div></div><div class="fase-sono"><div class="fase-topo"><span>Leve</span><span>4h11</span></div><div class="fase-barra"><div class="fase-fill" style="width:77%;"></div></div></div><div class="fase-sono"><div class="fase-topo"><span>REM</span><span>0h15</span></div><div class="fase-barra"><div class="fase-fill" style="width:5%;"></div></div></div><div class="fase-sono"><div class="fase-topo"><span>Acordado</span><span>0h14</span></div><div class="fase-barra"><div class="fase-fill" style="width:4%;"></div></div></div></div>
+  <div class="grid"><div class="c"><p class="k">Sono</p><p class="v">Sem dados</p><p class="s">ainda nao sincronizado</p></div><div class="c"><p class="k">Equilibrio do coracao</p><p class="v">—</p><p class="s"></p></div><div class="c"><p class="k">Coracao em repouso</p><p class="v">57 bpm</p><p class="s" style="color:#4E7D1B;font-weight:600;">-1 bpm vs media</p></div><div class="c"><p class="k">Bateria do corpo</p><p class="v">74%</p><p class="s" style="color:#4E7D1B;font-weight:600;">Alta · +8% vs sua media</p></div></div>
+  
   <div class="sect">Treino de amanha</div>
-  <div class="card-treino">
+  <div class="card-treino clicavel" data-toggle="det-amanha">
     <span class="icone">&#127939;</span>
     <div>
-      <div class="nome">Sem treino planejado</div>
-      <div class="sub">Nada agendado no Garmin pra amanha</div>
+      <div class="nome">12/12 Sab - Corrida 5 Km</div>
+      <div class="sub">5,0 km · intervalado - detalhe abaixo</div>
     </div>
-    
+    <span class="seta">&#9660;</span>
   </div>
-  
+  <div id="det-amanha" class="hide"><div class="sect" style="margin-top:8px;font-size:12px;">Detalhe do treino</div><div class="box"><div class="row"><span class="rk">Correr 5,0 km</span></div></div></div>
 
   <div class="sect">Essa semana</div>
-  <div class="box"><div class="row"><span class="rk">Sabado 12/12</span><span class="rv">12/12 Sab - Corrida 5 Km</span></div></div>
+  <div class="box"><div class="row"><span class="rk">Sem mais treinos agendados essa semana</span></div></div>
 
   <div class="sect">Hoje &amp; objetivo</div>
   <div class="mini-card">
@@ -144,9 +144,9 @@
 </section>
 
 <section data-p="pos" class="hide">
-  <div class="sect">Treinos de 09/12</div>
-  <div class="note">Nesse dia: sono mediano naquela noite (nota 72).</div>
-  <div class="box" style="margin-bottom:10px;"><div class="row"><span class="rk">07:43 &middot; Corrida</span><span class="rv">10,1 km · 6:47/km · Sem comparacao ainda</span></div><div class="note">Primeira corrida registrada perto de 10 km — ainda sem historico pra comparar.</div><div class="row3"><span>1 km</span><span>6:11/km</span><span>135 bpm</span></div><div class="row3"><span>2 km</span><span>5:54/km</span><span>167 bpm</span></div><div class="row3"><span>3 km</span><span>5:24/km</span><span>159 bpm</span></div><div class="row3"><span>4 km</span><span>20:28/km</span><span>145 bpm</span></div><div class="row3"><span>5 km</span><span>5:19/km</span><span>158 bpm</span></div><div class="row3"><span>6 km</span><span>26:40/km</span><span>149 bpm</span></div><div class="row3"><span>7 km</span><span>5:05/km</span><span>164 bpm</span></div><div class="row3"><span>8 km</span><span>27:04/km</span><span>149 bpm</span></div><div class="row3"><span>9 km</span><span>5:08/km</span><span>163 bpm</span></div><div class="row3"><span>10 km</span><span>26:58/km</span><span>150 bpm</span></div><div class="row3"><span>11 km</span><span>5:01/km</span><span>159 bpm</span></div><div class="row3"><span>12 km</span><span>15:42/km</span><span>149 bpm</span></div><div class="row3"><span>13 km</span><span>5:33/km</span><span>164 bpm</span></div><div class="row3"><span>14 km</span><span>18:14/km</span><span>150 bpm</span></div><div class="row3"><span>15 km</span><span>4:56/km</span><span>163 bpm</span></div><div class="row3"><span>16 km</span><span>65:45/km</span><span>157 bpm</span></div><div class="row3"><span>17 km</span><span>5:22/km</span><span>169 bpm</span></div><div class="row3"><span>18 km</span><span>13:30/km</span><span>154 bpm</span></div><div class="row3"><span>19 km</span><span>5:40/km</span><span>167 bpm</span></div><div class="row3"><span>20 km</span><span>14:21/km</span><span>152 bpm</span></div><div class="row3"><span>21 km</span><span>5:35/km</span><span>168 bpm</span></div><div class="row3"><span>22 km</span><span>12:37/km</span><span>162 bpm</span></div><div class="grid" style="margin:8px 0;"><div class="c"><p class="k">FC media</p><p class="v">158 bpm</p><p class="s"></p></div><div class="c"><p class="k">FC maxima</p><p class="v">179 bpm</p><p class="s"></p></div><div class="c"><p class="k">Tempo total</p><p class="v">1:08:34</p><p class="s"></p></div><div class="c"><p class="k">Calorias</p><p class="v">901</p><p class="s"></p></div></div></div>
+  <div class="sect">Treinos de 10/12</div>
+  <div class="note">Nesse dia: sono fraco naquela noite (nota 57).</div>
+  <div class="box" style="margin-bottom:10px;"><div class="row"><span class="rk">06:24 &middot; Musculacao</span><span class="rv">52:37</span></div><div class="grid" style="margin:8px 0;"><div class="c"><p class="k">FC media</p><p class="v">102 bpm</p><p class="s"></p></div><div class="c"><p class="k">Calorias</p><p class="v">282</p><p class="s"></p></div></div></div>
 
   <div class="sect">Meta</div>
   <div class="goal">
@@ -155,7 +155,7 @@
     <div class="s">Semana 13 de 13 do ciclo</div>
   </div>
   <div class="sect">Previsao de tempo (Garmin)</div>
-  <div class="grid"><div class="c"><p class="k">5 km</p><p class="v">23:29</p><p class="s"></p></div><div class="c"><p class="k">10 km</p><p class="v">49:53</p><p class="s"></p></div><div class="c"><p class="k">Meia</p><p class="v">1:52:32</p><p class="s"></p></div><div class="c"><p class="k">Maratona</p><p class="v">4:12:29</p><p class="s"></p></div></div>
+  <div class="grid"><div class="c"><p class="k">5 km</p><p class="v">23:29</p><p class="s"></p></div><div class="c"><p class="k">10 km</p><p class="v">49:54</p><p class="s"></p></div><div class="c"><p class="k">Meia</p><p class="v">1:52:35</p><p class="s"></p></div><div class="c"><p class="k">Maratona</p><p class="v">4:12:34</p><p class="s"></p></div></div>
 
   <div class="sect">Historico</div>
   <div class="box"><div class="row"><span class="rk">5 km</span><span class="rv">26:28</span></div><div class="row"><span class="rk">1 km</span><span class="rv">5:00</span></div><div class="row"><span class="rk">1 milha</span><span class="rv">8:03</span></div></div>
@@ -177,7 +177,7 @@
   </div>
 </section>
 
-<div class="foot">Atualizado automaticamente em 10/12 as 06:30</div>
+<div class="foot">Atualizado automaticamente em 11/12 as 06:30</div>
 </div>
 <script>
  var tabs=document.querySelectorAll('.tab'),ps=document.querySelectorAll('[data-p]');
@@ -192,7 +192,7 @@
 </script>
 <script>
 (function() {
-  var dadosRel = {"labels": ["27/11", "28/11", "29/11", "30/11", "01/12", "02/12", "03/12", "04/12", "05/12", "06/12", "07/12", "08/12", "09/12", "10/12"], "minutos_por_esporte": {"Corrida": [0.0, 0.0, 70.84514973958333, 0.0, 41.43736572265625, 10.709850056966145, 47.138916015625, 0.0, 0.0, 102.20253092447916, 0.0, 40.22303466796875, 68.55847981770833, 0.0], "Forca": [0.0, 25.290533447265624, 0.0, 46.32998453776042, 0.0, 0.0, 0.0, 52.335933430989584, 0.0, 0.0, 70.78592936197917, 0.0, 0.0, 0.0], "Ciclismo": [0.0, 0.0, 0.0, 0.0, 35.44076741536459, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], "Natacao": [0.0, 40.044917805989584, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], "Outro": [0.0, 0.0, 0.0, 0.0, 0.0, 15.630716959635416, 0.0, 0.0, 0.0, 0.0, 0.0, 23.376100667317708, 0.0, 0.0]}, "descanso": [true, false, false, false, false, false, false, false, true, false, false, false, false, true]};
+  var dadosRel = {"labels": ["28/11", "29/11", "30/11", "01/12", "02/12", "03/12", "04/12", "05/12", "06/12", "07/12", "08/12", "09/12", "10/12", "11/12"], "minutos_por_esporte": {"Corrida": [0.0, 70.84514973958333, 0.0, 41.43736572265625, 10.709850056966145, 47.138916015625, 0.0, 0.0, 102.20253092447916, 0.0, 40.22303466796875, 68.55847981770833, 0.0, 0.0], "Forca": [25.290533447265624, 0.0, 46.32998453776042, 0.0, 0.0, 0.0, 52.335933430989584, 0.0, 0.0, 70.78592936197917, 0.0, 0.0, 52.61991780598958, 0.0], "Ciclismo": [0.0, 0.0, 0.0, 35.44076741536459, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], "Natacao": [40.044917805989584, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], "Outro": [0.0, 0.0, 0.0, 0.0, 15.630716959635416, 0.0, 0.0, 0.0, 0.0, 0.0, 23.376100667317708, 0.0, 0.0, 0.0]}, "descanso": [false, false, false, false, false, false, false, true, false, false, false, false, false, true]};
   var coresRel = {"Corrida": "#0072B2", "Forca": "#D55E00", "Ciclismo": "#009E73", "Natacao": "#56B4E9", "Outro": "#CC79A7"};
   var CORDESCANSO = "#B9B6AF";
 
