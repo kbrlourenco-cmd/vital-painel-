@@ -75,7 +75,7 @@
  .chat-linha button{background:#132A44;color:#fff;border:none;border-radius:9px;padding:0 16px;font-weight:600;cursor:pointer;}
  .chat-linha button:disabled{background:#AEB8C2;cursor:default;}
 </style></head><body><div class="wrap">
-<header><h1>Bom dia, Kleber! &#128075;</h1><p>Segunda, 14 de dezembro</p></header>
+<header><h1>Bom dia, Kleber! &#128075;</h1><p>Terca, 15 de dezembro</p></header>
 
 <div class="tabs">
   <button class="tab on" data-t="hoje">Hoje</button>
@@ -90,52 +90,57 @@
     <div class="corpo">
       <div class="gauge"><svg width="104" height="104" viewBox="0 0 96 96">
 <circle cx="48" cy="48" r="42" fill="none" stroke="#EDECE7" stroke-width="9"/>
-<circle cx="48" cy="48" r="42" fill="none" stroke="#C0392B" stroke-width="9"
- stroke-dasharray="263.9" stroke-dashoffset="216.4"
+<circle cx="48" cy="48" r="42" fill="none" stroke="#6E6E68" stroke-width="9"
+ stroke-dasharray="263.9" stroke-dashoffset="263.9"
  stroke-linecap="round" transform="rotate(-90 48 48)"/>
-<text x="48" y="52" text-anchor="middle" font-size="24" font-weight="700" fill="#C0392B">18</text>
+<text x="48" y="52" text-anchor="middle" font-size="24" font-weight="700" fill="#6E6E68">—</text>
 <text x="48" y="68" text-anchor="middle" font-size="10" fill="#6E6E68">/100</text>
 </svg></div>
       <div>
-        <div class="label" style="color:#C0392B;">Descanso</div>
-        <div class="desc">O corpo pede descanso. Nada de treino forte hoje. Motivo: sono fraco na ultima noite (nota 32). (-68% vs sua media dos ultimos 7 dias.)</div>
+        <div class="label" style="color:#6E6E68;">Sem dados</div>
+        <div class="desc">Sem leitura do Garmin hoje.</div>
       </div>
     </div>
     <a href="#sinais" class="link">Ver detalhes &rarr;</a>
   </div>
 
   <div class="sect">Treino de hoje</div>
-  <div class="card-treino">
+  <div class="card-treino clicavel" data-toggle="det-hoje">
     <span class="icone">&#127939;</span>
     <div>
-      <div class="nome">Sem treino planejado</div>
-      <div class="sub">Nada agendado no Garmin pra hoje</div>
+      <div class="nome">15/12 Ter - Corrida </div>
+      <div class="sub">Sem meta detalhada</div>
     </div>
-    
+    <span class="seta">&#9660;</span>
   </div>
-  
+  <div id="det-hoje" class="hide">
+  <div class="hero" style="background:#EDECE7;margin-top:10px;">
+    <div class="k" style="color:#6E6E68;">Recomendacao</div>
+    <div class="v" style="color:#3A3A36;">Sem dados suficientes</div>
+    <div class="d" style="color:#3A3A36;">Sem leitura do Garmin hoje pra cruzar com o treino planejado.</div>
+  </div><div class="box" style="margin-top:10px;"><div class="row"><span class="rk">Correr 40:00</span></div></div></div>
 
   <div class="sect" id="sinais">Principais sinais</div>
-  <div class="grid"><div class="c"><p class="k">Sono</p><p class="v">32</p><p class="s" style="color:#C0392B;font-weight:600;">5h29 dormidas · -52% vs sua media</p></div><div class="c"><p class="k">Equilibrio do coracao</p><p class="v">Equilibrado</p><p class="s" style="color:#4E7D1B;font-weight:600;">26ms · -26% vs media</p></div><div class="c"><p class="k">Coracao em repouso</p><p class="v">62 bpm</p><p class="s" style="color:#B0710F;font-weight:600;">+3 bpm vs media</p></div><div class="c"><p class="k">Bateria do corpo</p><p class="v">29%</p><p class="s" style="color:#C0392B;font-weight:600;">Baixa · -57% vs sua media</p></div></div>
-  <div class="sect">Fases do sono</div><div class="box"><div class="fase-sono"><div class="fase-topo"><span>Profundo</span><span>0h59</span></div><div class="fase-barra"><div class="fase-fill" style="width:18%;"></div></div></div><div class="fase-sono"><div class="fase-topo"><span>Leve</span><span>4h30</span></div><div class="fase-barra"><div class="fase-fill" style="width:82%;"></div></div></div><div class="fase-sono"><div class="fase-topo"><span>Acordado</span><span>2h25</span></div><div class="fase-barra"><div class="fase-fill" style="width:44%;"></div></div></div></div>
+  <div class="grid"><div class="c"><p class="k">Sono</p><p class="v">Sem dados</p><p class="s">ainda nao sincronizado</p></div><div class="c"><p class="k">Equilibrio do coracao</p><p class="v">—</p><p class="s"></p></div><div class="c"><p class="k">Coracao em repouso</p><p class="v">—</p><p class="s"></p></div><div class="c"><p class="k">Bateria do corpo</p><p class="v">—</p><p class="s"></p></div></div>
+  
   <div class="sect">Treino de amanha</div>
   <div class="card-treino clicavel" data-toggle="det-amanha">
     <span class="icone">&#127939;</span>
     <div>
-      <div class="nome">15/12 Ter - Corrida </div>
-      <div class="sub">intervalado - detalhe abaixo</div>
+      <div class="nome">16/12 Qua - Corrida 8 Km</div>
+      <div class="sub">8,0 km · intervalado - detalhe abaixo</div>
     </div>
     <span class="seta">&#9660;</span>
   </div>
-  <div id="det-amanha" class="hide"><div class="sect" style="margin-top:8px;font-size:12px;">Detalhe do treino</div><div class="box"><div class="row"><span class="rk">Correr 40:00</span></div></div></div>
+  <div id="det-amanha" class="hide"><div class="sect" style="margin-top:8px;font-size:12px;">Detalhe do treino</div><div class="box"><div class="row"><span class="rk">Aquecer 10:00</span></div><div class="row"><span class="rk">Repetir 10x: Correr 400m / Correr 400m</span></div><div class="row"><span class="rk">Correr 10:00</span></div></div></div>
 
   <div class="sect">Essa semana</div>
-  <div class="box"><div class="row"><span class="rk">Quarta 16/12</span><span class="rv">16/12 Qua - Corrida 8 Km</span></div><div class="row"><span class="rk">Quinta 17/12</span><span class="rv">17/12 Qui - Corrida </span></div></div>
+  <div class="box"><div class="row"><span class="rk">Quinta 17/12</span><span class="rv">17/12 Qui - Corrida </span></div></div>
 
   <div class="sect">Hoje &amp; objetivo</div>
   <div class="mini-card">
     <p class="mini-label">Prioridade de hoje</p>
-    <p class="mini-texto">Hidrate bem e evite treino intenso hoje.</p>
+    <p class="mini-texto">Mantenha a rotina - nada fora do normal hoje.</p>
   </div>
   <div class="mini-card">
     <p class="mini-label">Objetivo</p>
@@ -177,7 +182,7 @@
   </div>
 </section>
 
-<div class="foot">Atualizado automaticamente em 14/12 as 11:52</div>
+<div class="foot">Atualizado automaticamente em 15/12 as 06:30</div>
 </div>
 <script>
  var tabs=document.querySelectorAll('.tab'),ps=document.querySelectorAll('[data-p]');
@@ -192,7 +197,7 @@
 </script>
 <script>
 (function() {
-  var dadosRel = {"labels": ["01/12", "02/12", "03/12", "04/12", "05/12", "06/12", "07/12", "08/12", "09/12", "10/12", "11/12", "12/12", "13/12", "14/12"], "minutos_por_esporte": {"Corrida": [41.43736572265625, 10.709850056966145, 47.138916015625, 0.0, 0.0, 102.20253092447916, 0.0, 40.22303466796875, 68.55847981770833, 0.0, 0.0, 42.70223388671875, 0.0, 0.0], "Forca": [0.0, 0.0, 0.0, 52.335933430989584, 0.0, 0.0, 70.78592936197917, 0.0, 0.0, 52.61991780598958, 40.8683349609375, 0.0, 0.0, 64.00468343098959], "Ciclismo": [35.44076741536459, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], "Natacao": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], "Outro": [0.0, 15.630716959635416, 0.0, 0.0, 0.0, 0.0, 0.0, 23.376100667317708, 0.0, 0.0, 0.0, 0.0, 69.165283203125, 0.0]}, "descanso": [false, false, false, false, true, false, false, false, false, false, false, false, false, false]};
+  var dadosRel = {"labels": ["02/12", "03/12", "04/12", "05/12", "06/12", "07/12", "08/12", "09/12", "10/12", "11/12", "12/12", "13/12", "14/12", "15/12"], "minutos_por_esporte": {"Corrida": [10.709850056966145, 47.138916015625, 0.0, 0.0, 102.20253092447916, 0.0, 40.22303466796875, 68.55847981770833, 0.0, 0.0, 42.70223388671875, 0.0, 0.0, 0.0], "Forca": [0.0, 0.0, 52.335933430989584, 0.0, 0.0, 70.78592936197917, 0.0, 0.0, 52.61991780598958, 40.8683349609375, 0.0, 0.0, 64.00468343098959, 0.0], "Ciclismo": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], "Natacao": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], "Outro": [15.630716959635416, 0.0, 0.0, 0.0, 0.0, 0.0, 23.376100667317708, 0.0, 0.0, 0.0, 0.0, 69.165283203125, 0.0, 0.0]}, "descanso": [false, false, false, true, false, false, false, false, false, false, false, false, false, true]};
   var coresRel = {"Corrida": "#0072B2", "Forca": "#D55E00", "Ciclismo": "#009E73", "Natacao": "#56B4E9", "Outro": "#CC79A7"};
   var CORDESCANSO = "#B9B6AF";
 
